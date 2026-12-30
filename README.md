@@ -271,7 +271,7 @@ Candidates are sorted first by RT distance from apex and then by precursor ppm e
 
 ---
 
-## Deisotoping: `GUI/deisotope_features.py`
+## Deisotoping: 
 
 ### Data structures
 
@@ -708,7 +708,7 @@ The pipeline writes real matched MS2 spectra rather than averaged consensus spec
 
 A separate technical document provides the full annotation implementation reference:
 
-- `GUI/ANNOTATION_PIPELINE.md`
+
 
 The high-level annotation algorithms are:
 
